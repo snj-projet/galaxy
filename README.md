@@ -20,6 +20,8 @@ Ta clé Spotify est personnelle : ne l'envoie à personne, même à un ami.
 
 - Lecture, recherche, playlists et titres likés
 - Paroles qui suivent la musique
+- Mini-lecteur : une petite fenêtre où tu choisis ce qui s'affiche
+- Icône près de l'horloge : fermer la fenêtre garde la musique, clic droit puis Quitter pour l'arrêter
 - Jam : écouter à plusieurs en même temps, avec une liste d'amis
 - Interface à personnaliser : couleurs, fond, logo
 
@@ -30,7 +32,7 @@ Galaxy regarde au démarrage si une nouvelle version existe sur cette page et te
 ## Vie privée
 
 - Tes clés et tes réglages restent sur ton PC.
-- Les paroles viennent de [LRCLIB](https://lrclib.net), qui reçoit le titre écouté quand l'onglet Paroles est ouvert.
+- Les paroles viennent de [LRCLIB](https://lrclib.net), qui reçoit le titre écouté quand l'onglet Paroles est ouvert ou que le mini-lecteur affiche les paroles.
 - Le jam passe par un tunnel Cloudflare, et la liste d'amis par [ntfy.sh](https://ntfy.sh) avec des messages chiffrés.
 - La recherche de mise à jour contacte GitHub à chaque démarrage.
 
