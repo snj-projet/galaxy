@@ -1,12 +1,13 @@
 # Galaxy
 
-Un lecteur Spotify léger pour Windows, au style galaxie.
+Un lecteur Spotify léger pour Windows et Linux, au style galaxie.
 
-### [Télécharger Galaxy.exe](../../releases/latest/download/Galaxy.exe)
+### [Télécharger pour Windows](../../releases/latest/download/Galaxy.exe)
+### [Télécharger pour Linux](../../releases/latest/download/Galaxy-linux)
 
-Il faut Windows 10 ou 11 (64 bits) et un compte **Spotify Premium**.
+Il faut un compte **Spotify Premium**, et Windows 10 ou 11 (64 bits) ou un Linux récent (64 bits, par exemple Ubuntu 24.04, Mint 22, Debian 13 ou Fedora 40).
 
-## Installation
+## Installation sous Windows
 
 Compte environ 5 minutes, à faire une seule fois.
 
@@ -16,13 +17,23 @@ Compte environ 5 minutes, à faire une seule fois.
 
 Ta clé Spotify est personnelle : ne l'envoie à personne, même à un ami.
 
+## Installation sous Linux
+
+1. Mets `Galaxy-linux` dans un dossier à toi, par exemple `~/Applications`.
+2. Rends-le exécutable : clic droit, Propriétés, « Exécutable comme un programme ». Ou dans un terminal : `chmod +x Galaxy-linux`.
+3. Lance-le et suis les mêmes 4 étapes. Il s'ajoute tout seul au menu des applications.
+
+Bon à savoir :
+- Sous GNOME sans zone de notification (Fedora, Debian), il faut l'extension AppIndicator pour avoir l'icône près de l'horloge. Sans elle, fermer la fenêtre quitte Galaxy. Ubuntu, KDE, Mint et Xfce l'ont déjà.
+- Sous Wayland, Galaxy passe par XWayland, présent par défaut presque partout.
+
 ## Ce que Galaxy fait
 
 - Lecture, recherche, playlists et titres likés
 - Paroles qui suivent la musique
 - Mini-lecteur : une petite fenêtre où tu choisis ce qui s'affiche, et qui laisse passer les clics quand tu joues
 - Icône près de l'horloge : fermer la fenêtre garde la musique, clic droit puis Quitter pour l'arrêter
-- Lancement au démarrage de Windows, si tu l'actives dans les paramètres
+- Lancement au démarrage du PC, si tu l'actives dans les paramètres
 - Jam : écouter à plusieurs en même temps, avec une liste d'amis
 - Interface à personnaliser : couleurs, fond, logo
 
@@ -32,7 +43,7 @@ Galaxy regarde au démarrage si une nouvelle version existe sur cette page et te
 
 ## Vie privée
 
-- Tes clés et tes réglages restent sur ton PC.
+- Tes clés et tes réglages restent sur ton PC. Sous Linux, ils sont dans `~/.local/share/galaxy`, lisible par toi seul.
 - Les paroles viennent de [LRCLIB](https://lrclib.net), qui reçoit le titre écouté quand l'onglet Paroles est ouvert ou que le mini-lecteur affiche les paroles.
 - Le jam passe par un tunnel Cloudflare, et la liste d'amis par [ntfy.sh](https://ntfy.sh) avec des messages chiffrés.
 - La recherche de mise à jour contacte GitHub à chaque démarrage.
