@@ -20,8 +20,9 @@ Ta clé Spotify est personnelle : ne l'envoie à personne, même à un ami.
 
 - Lecture, recherche, playlists et titres likés
 - Paroles qui suivent la musique
-- Mini-lecteur : une petite fenêtre où tu choisis ce qui s'affiche
+- Mini-lecteur : une petite fenêtre où tu choisis ce qui s'affiche, et qui laisse passer les clics quand tu joues
 - Icône près de l'horloge : fermer la fenêtre garde la musique, clic droit puis Quitter pour l'arrêter
+- Lancement au démarrage de Windows, si tu l'actives dans les paramètres
 - Jam : écouter à plusieurs en même temps, avec une liste d'amis
 - Interface à personnaliser : couleurs, fond, logo
 
